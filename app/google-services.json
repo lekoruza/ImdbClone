@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "1036619505244",
+    "project_id": "orwma-c6413",
+    "storage_bucket": "orwma-c6413.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036619505244:android:d5e5f4d3cd2ddfb85d5099",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1036619505244-vfiabe6nuemt8s3pbjalpdkv7m113s5t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBohiPcXE-S08RJ_ZzM-VTSDHw5k0pkpG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1036619505244-vfiabe6nuemt8s3pbjalpdkv7m113s5t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036619505244:android:7bd25409540e3c7a5d5099",
+        "android_client_info": {
+          "package_name": "com.example.projektruzaleko"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1036619505244-vfiabe6nuemt8s3pbjalpdkv7m113s5t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBohiPcXE-S08RJ_ZzM-VTSDHw5k0pkpG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1036619505244-vfiabe6nuemt8s3pbjalpdkv7m113s5t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
